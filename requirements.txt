@@ -1,0 +1,17 @@
+# requirements
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-groq
+langchain-google-genai
+langchain-huggingface
+langchain-chroma
+langchain-community
+langchain-text-splitters
+sentence-transformers
+rank-bm25
+chromadb
+pypdf
+python-dotenv
+pydantic
